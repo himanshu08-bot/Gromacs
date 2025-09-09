@@ -1,0 +1,25 @@
+Input PDB placement
+
+Your script gmx_workflow.sh expects the PDB file in the same folder where you run the command.
+
+Example: if your PDB is 102L.pdb, keep it in the same directory as the script.
+
+Your folder should look like this:
+
+project_folder/
+ ├── gmx_workflow.sh
+ ├── 102L.pdb
+ ├── ions.mdp
+ ├── em.mdp
+ ├── nvt.mdp
+ ├── npt.mdp
+ ├── md.mdp
+
+🔹 Running the script
+chmod +x gmx_workflow.sh
+./gmx_workflow.sh 102L.pdb
+
+
+Here, 102L.pdb is the input PDB file name. You can replace it with any other PDB, e.g.:
+
+./gmx_workflow.sh myprotein.pdb
